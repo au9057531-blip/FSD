@@ -52,5 +52,3 @@ function delete1 () {
 
 createFile();
 read();
-update();
-// delete1();
