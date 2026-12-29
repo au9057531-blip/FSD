@@ -6,7 +6,7 @@ const app = express();
 const PORT = 4000;
 
 const users = [
-    { id: "1", name: "deepak", role: "developer" },
+    { id: "1", name: "Ayushi", role: "developer" },
     { id: "2", name: "jay", role: "developer" },
 ];
 

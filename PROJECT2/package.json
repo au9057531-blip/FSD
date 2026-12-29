@@ -1,0 +1,19 @@
+{
+  "name": "peopleos-hrms",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail \"npm run dev --workspace hrms-api\" \"npm run dev --workspace hrms-web\"",
+    "build": "npm run build --workspace hrms-web",
+    "test": "npm test --workspace hrms-api",
+    "start": "npm run start --workspace hrms-api",
+    "create-admin": "npm run create-admin --workspace hrms-api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
